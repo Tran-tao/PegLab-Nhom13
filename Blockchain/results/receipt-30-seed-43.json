@@ -1,0 +1,67 @@
+{
+  "network": "hardhat",
+  "chainId": 31337,
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deployment": "0xa8ff540646de282a05a342252d20444cc558ceb59d2ffb19d38f948361a7ee72",
+  "params": {
+    "supply": 500,
+    "capital": 550,
+    "reserve": 5,
+    "whale": 30,
+    "panic": 1.9,
+    "cap": 20,
+    "seed": 43
+  },
+  "days": [
+    {
+      "day": 1,
+      "block": 2,
+      "tx": "0x8f075896067cd8a0e0c5fe0aa85da3a50456b84e871e73f8e9e9e06467892d1f",
+      "gas": "58037",
+      "actual": {
+        "supply": 475,
+        "volatileSupply": 100,
+        "reserve": 0,
+        "mint": 0
+      },
+      "expected": {
+        "supply": 475,
+        "volatileSupply": 100,
+        "reserve": 0,
+        "mint": 0
+      }
+    },
+    {
+      "day": 2,
+      "block": 3,
+      "tx": "0xa2ef6561986ea8509a5e17d787151186ffa8307984fc25cd67f732711969e8a4",
+      "gas": "45748",
+      "actual": {
+        "supply": 443.750429,
+        "volatileSupply": 105.68174,
+        "reserve": 0,
+        "mint": 5.68174
+      },
+      "expected": {
+        "supply": 443.75042901006765,
+        "volatileSupply": 105.6817401799877,
+        "reserve": 0,
+        "mint": 5.681740179987699
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "repeated day",
+      "reason": "day out of order"
+    },
+    {
+      "name": "over cap",
+      "reason": "daily cap"
+    },
+    {
+      "name": "unauthorized caller",
+      "reason": "operator only"
+    }
+  ]
+}
