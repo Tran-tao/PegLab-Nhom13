@@ -1,0 +1,39 @@
+{
+  "name": "peglab-nhom13",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run type-check && vite build && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src vite.config.ts",
+    "test": "vitest run --maxWorkers=1",
+    "snapshot": "node scripts/snapshot.mjs",
+    "offline": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.1.13",
+    "echarts": "5.6.0",
+    "ethers": "6.14.4",
+    "lucide-react": "0.468.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "tailwindcss": "4.1.13",
+    "vite": "6.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.32",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "eslint": "9.29.0",
+    "https-proxy-agent": "7.0.6",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.34.1",
+    "vitest": "3.2.4"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provider": "DefiLlama Stablecoins",
+  "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+  "retrieved": "2026-12-02T15:47:03.596Z",
+  "sha256": "65e58d508df9d5b7b656b9522cfc32bc988c5a0504c253868004599115237023",
+  "assets": [
+    {
+      "id": "tether",
+      "symbol": "USDT",
+      "price": 0.9988801979999999,
+      "circulating": 173181178386.4567
+    },
+    {
+      "id": "usd-coin",
+      "symbol": "USDC",
+      "price": 0.9998039537500001,
+      "circulating": 68760181496.11299
+    },
+    {
+      "id": "dai",
+      "symbol": "DAI",
+      "price": 0.9999045627557218,
+      "circulating": 3707192440.7264237
+    },
+    {
+      "id": "ethena-usde",
+      "symbol": "USDe",
+      "price": 0.9997739874999999,
+      "circulating": 4825163461.122847
+    },
+    {
+      "id": "first-digital-usd",
+      "symbol": "FDUSD",
+      "price": 0.9939805125,
+      "circulating": 276655225.54297096
+    }
+  ]
+}
